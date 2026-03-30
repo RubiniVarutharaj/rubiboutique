@@ -1,0 +1,119 @@
+body{
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+background:black;
+color:white;
+padding:15px;
+}
+
+.navbar a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:20px;
+}
+
+.card{
+border:1px solid #ddd;
+padding:15px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card button{
+background:pink;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+.cart{
+padding:20px;
+}
+
+.cartItem{
+display:flex;
+justify-content:space-between;
+border-bottom:1px solid #ddd;
+padding:10px 0;
+}
+
+.home{
+text-align:center;
+padding:100px;
+}
+
+.home button{
+padding:15px;
+font-size:18px;
+background:pink;
+border:none;
+cursor:pointer;
+}
+
+.footer{
+background:#111;
+color:white;
+padding:40px;
+margin-top:40px;
+}
+
+.footerContainer{
+display:flex;
+justify-content:space-between;
+max-width:1000px;
+margin:auto;
+}
+
+.footer a{
+display:block;
+color:white;
+text-decoration:none;
+margin:5px 0;
+}
+
+.copy{
+text-align:center;
+margin-top:20px;
+}
+
+.slider{
+width:100%;
+height:400px;
+overflow:hidden;
+}
+
+.slider img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.home{
+text-align:center;
+}
+
+.home button{
+padding:15px;
+font-size:18px;
+background:pink;
+border:none;
+cursor:pointer;
+margin-top:20px;
+}
